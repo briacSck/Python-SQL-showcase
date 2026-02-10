@@ -13,7 +13,7 @@ This repository demonstrates SQL proficiency through economics research applicat
 ## Repository Structure
 
 ```
-python-sql-econ-research/
+Python-SQL-showcase/
 │
 ├── 01_fundamentals/              # Foundation: Basic SQL operations
 │   ├── email_aggregation.py      # Text parsing, aggregation, frequency counting
@@ -29,6 +29,7 @@ python-sql-econ-research/
 ├── 03_sample_data/
 │   └── economic_research.db      # SQLite database with firm panel data
 │
+├── .gitignore
 └── README.md
 ```
 
