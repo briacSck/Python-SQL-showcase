@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+*.db-journal
+*.sqlite-journal
+.DS_Store
+.vscode/
+.idea/
+*.log
+venv/
+env/
